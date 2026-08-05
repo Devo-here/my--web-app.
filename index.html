@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happyy Birthdayyy :33 </title>
+    <link rel="stylesheet" href="style_new.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<!-- Background Music -->
+    <audio id="bgmusic" loop preload="auto" src="music.mp3"></audio>
+<!-- Floating Hearts -->
+    <div class="hearts"></div>
+    <div class="stars"></div>
+    <div class="star-overlay"></div>
+    <div class="plane-container hidden" id="planeContainer">
+        <div class="plane" id="plane">✈️</div>
+    </div>
+    <div class="cursor" id="customCursor"><div class="cursor-inner"></div></div>
+
+<section id="loader">
+    <div class="loader-inner">
+        <h1>✨</h1>
+        <div class="loader-message" id="loaderMessage">Someone very special has a birthday today...</div>
+        <div class="loader-countdown" id="loaderCountdown"></div>
+    </div>
+</section>
+
+<!-- Intro Story -->
+<section id="introStory" class="hidden">
+    <div class="story-box">
+        <p id="introTyping"></p>
+    </div>
+</section>
+
+<main id="mainContent" class="hidden">
+
+
+<section class="hero">
+    <h3>Happyyyy Birthdayyyy Trishuuu :333 🥂</h3>
+    <h1 id="Trisha">MY FAV PERSOONN 💕</h1>
+    <p>Today isn't just another day... it's your special day! 🎉</p>
+
+    <button id="startBtn">
+        Open Your Surprise!  🎁
+    </button> 
+
+</section>
+
+<section class="message hidden" id="messageSection">
+    <div class="glass">
+        <h2>💌 A little message</h2>
+        <p id="typingText"></p>
+        </div>
+</section>
+
+        <section id="gallerySection" class="gallery">
+
+            <h2>📸 YOU DAA REALL BEAUTY</h2>
+
+            <div class="slider">
+
+                <img src="images/photo1.jpg" class="slide active" alt="Birthday photo 1">
+
+                <img src="images/photo2.jpg" class="slide" alt="Birthday photo 2">
+
+                <img src="images/photo3.jpg" class="slide" alt="Birthday photo 3">
+
+                <img src="images/photo4.jpg" class="slide" alt="Birthday photo 4">
+
+                <img src="images/photo5.jpg" class="slide" alt="Birthday photo 5">
+
+                <img src="images/photo6.jpg" class="slide" alt="Birthday photo 6">
+
+                <div class="slider-caption">
+                    <p class="caption-text">Sweet moments together</p>
+                </div>
+
+            </div>
+
+            <div class="gallery-actions">
+                <button id="giftBtn">🎁 Open A Little Letter</button>
+            </div>
+
+        </section>
+
+        <!-- Memory Story -->
+        <section id="memoryStory" class="hidden">
+            <div class="story-box">
+                <p id="memoryTyping"></p>
+            </div>
+
+            <button id="continueBtn" class="hidden">
+                One Last Thing ❤️
+            </button>
+        </section>
+
+        <!-- Proposal -->
+
+        <!-- Proposal -->
+
+        <section id="proposal" class="hidden">
+
+            <div class="glass proposalCard">
+
+                <h1>
+                    ❤️
+                </h1>
+
+                <h2>
+                    One Last Thing...
+                </h2>
+
+                <div class="proposal-text">
+                    <p>Every smile you've shared with me has become one of my favorite memories.</p>
+                    <p>You make ordinary days feel extraordinary.</p>
+                    <p>I created this little surprise because I wanted you to know how much you mean to me.</p>
+                    <p class="proposal-strong">I really like you.</p>
+                    <p>If you ever feel the same, I'd love the chance to make even more beautiful memories together.</p>
+                </div>
+
+                <div class="buttons">
+
+                    <button id="yesBtn">
+                        ❤️ Yes
+                    </button>
+
+                    <button id="laterBtn">
+                        🌸 I Need Some Time
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Final Screen -->
+
+        <section id="finalScreen" class="hidden">
+
+            <h1>
+                🎉
+            </h1>
+
+            <h2 id="finalMessage">
+                Thank You ❤️
+            </h2>
+
+        </section>
+
+    </main>
+
+    <!-- Confetti -->
+    <canvas id="confetti"></canvas>
+
+    <!-- Fireworks -->
+    <canvas id="fireworks"></canvas>
+
+    <script src="script_new.js"></script>
+
+</body>
+</html>
