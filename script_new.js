@@ -485,7 +485,7 @@ yesBtn.addEventListener("click",()=>{
 
     });
 
-    finalMessage.innerHTML="❤️ You Made My Day ❤️";
+    finalMessage.innerHTML="You Made Me The Happiest Person Alive 💖💕";
 
     launchConfetti();
 
